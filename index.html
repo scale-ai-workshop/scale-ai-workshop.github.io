@@ -2,12 +2,26 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#071d2a">
 <meta name="robots" content="noindex, nofollow, noimageindex">
 <title>SCALE-AI - ASPLOS 2027 Workshop</title><meta name="description" content="Cross-Layer Design of Scale-Up and Scale-Out Fabrics and Collective Communication for AI Systems. An ASPLOS 2027 workshop in Heraklion, Crete.">
-<link rel="icon" href="assets/scale-ai-logo.webp"><link rel="preload" href="assets/display.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css"><script defer src="site.js"></script></head>
+<link rel="icon" href="assets/scale-ai-logo.webp"><link rel="preload" href="assets/display.ttf" as="font" type="font/ttf" crossorigin><link rel="stylesheet" href="style.css"><script defer src="site.js"></script>
+<style>
+/* Submission links and workshop publication options */
+a.submission-action{display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;background:var(--teal);color:white;border-color:var(--teal);cursor:pointer}
+a.submission-action:hover,a.submission-action:focus-visible{background:#005e57}
+#submission-guidelines a,#proceedings a{color:#0756bf;font-weight:700;overflow-wrap:anywhere}
+#proceedings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;background:none;border:0;padding:0}
+#proceedings article{display:flex;flex-direction:column;padding:1rem 1.15rem;border:1px solid var(--line);border-top:3px solid var(--teal);border-radius:.7rem;background:linear-gradient(#f1f8f6,white 7rem);line-height:1.5}
+#proceedings h3{margin-bottom:.6rem;font-size:1.15rem;color:var(--teal)}
+.cfp #proceedings article p{margin:0}
+#proceedings #acm-notes{margin-top:1.5em;margin-top:1lh}
+.cfp #proceedings article .opt-out{margin-top:auto;border-inline-start:3px solid var(--teal);padding:.6rem .75rem;background:#f1f8f6}
+@media(max-width:50rem){#proceedings{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
 <body id="top"><a class="skip" href="#main">Skip to content</a>
 <header class="header"><div class="shell head-row"><a href="#top" class="brand" aria-label="SCALE-AI home"><span class="brand-symbol" aria-hidden="true"></span><span>SCALE-AI</span></a>
 <button id="menu-button" class="menu" aria-label="Menu" aria-expanded="false" aria-controls="main-nav"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 12h18M3 17h18"/></svg><span>Menu</span></button>
 <nav id="main-nav" aria-label="Main navigation"><a href="#cfp">Call for Papers</a><a href="#topics">Topics</a><a href="#dates">Dates</a><a href="#program">Program</a><a href="#organizers">Organizers</a><a class="conference" href="https://www.asplos-conference.org/asplos2027/"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg> ASPLOS 2027</a></nav>
-<button type="button" class="submission-action" disabled aria-describedby="hotcrp-status">Submissions Opening Soon</button>
+<a class="submission-action" href="https://scaleai27.hotcrp.com/" target="_blank" rel="noopener noreferrer">Submit via HotCRP</a>
 </div></header>
 <main id="main"><section class="hero" data-background="grid" aria-labelledby="title"><div class="shell hero-grid">
 <div class="intro"><h1 id="title"><img class="hero-logo" src="assets/scale-ai-logo.webp" width="2048" height="682" alt="SCALE-AI - ASPLOS 2027 Workshop"></h1>
@@ -82,18 +96,27 @@
 <section id="submission-guidelines" class="submission-guidelines" aria-labelledby="guidelines-heading">
 <h3 id="guidelines-heading">Submission Guidelines</h3>
 <ul class="cfp-bullets">
-<li><strong>Contributions.</strong> We welcome original research papers, work in progress, position and vision papers, experimental studies, and industry case studies.</li>
-<li><strong>Length.</strong> 4-6 pages, including figures and tables, excluding references.</li>
-<li><strong>Format.</strong> Write in English and use the two-column <a href="https://www.acm.org/publications/proceedings-template">ACM conference template</a> (<em>sigconf</em>). <a href="assets/scale-ai-template.tex" download>Download the LaTeX template</a>.</li>
-<li><strong>Review process.</strong> Submit an anonymized PDF via HotCRP for double-blind peer review. Omit author names and affiliations.</li>
-<li><strong>Presentation.</strong> At least one author of each accepted paper must register and present in person. Workshop registration fees apply.</li>
+    <li><strong>Contributions:</strong> We welcome original research papers, work-in-progress contributions, position and vision papers, experimental studies, and industry case studies.</li>
+    <li><strong>Length:</strong> 4-6 pages, including figures and tables, excluding references.</li>
+    <li><strong>Format:</strong> All manuscripts must be written in English and use the double-column <a href="https://www.acm.org/publications/proceedings-template">ACM conference style</a> (<em>sigconf</em>).</li>
+    <li><strong>Review process:</strong> Double-blind peer review. Submit an anonymized PDF via <a href="https://scaleai27.hotcrp.com/" target="_blank" rel="noopener noreferrer">HotCRP</a>.</li>
+    <li><strong>Presentation:</strong> At least one author of each accepted paper must register and present in person. Presentation slots will be confirmed upon completion of all applicable registration and publication requirements.</li>
+    <li><strong>Note:</strong> All submissions must comply with the applicable <a href="https://www.acm.org/publications/policies">ACM Publications Policies</a>. Workshop registration fees apply to both options.</li>
+    <li id="publication-options"><strong>Publication Options:</strong> Both publication options follow the same submission guidelines and review process.</li>
 </ul>
-<p class="submission-status" id="hotcrp-status">The SCALE-AI 2027 HotCRP submission link will appear here when submissions open.</p>
 </section>
-<section id="proceedings" aria-labelledby="proceedings-heading">
-<h3 id="proceedings-heading">Non-Archival Presentation</h3>
-<p>With the authors’ consent, we will make accepted papers available only on the SCALE-AI workshop website. No publication fee applies.</p>
-<p>We may also share presentation slides with the presenters’ permission.</p>
+<section id="proceedings" aria-labelledby="publication-options">
+    <article id="archival">
+      <h3>Archival Publication</h3>
+      <p>Accepted papers will be included in the SCALE-AI workshop proceedings unless the authors opt out. Subject to ACM approval, the proceedings will be published in the ACM Digital Library after the workshop. Papers must be unpublished and must not be under review elsewhere.</p>
+      <p id="acm-notes">Eligible corresponding authors at <a href="https://libraries.acm.org/acmopen/open-participants">ACM Open participating institutions</a> pay no article processing charge (APC). Otherwise, <a href="https://authors.acm.org/open-access/initiatives-services-authors-site#2027-Subsidized-APC-Pricing">publication fees</a> may apply. Check whether you qualify for <a href="https://www.acm.org/publications/policies/policy-on-geographic-apc-waivers-and-discounts">waivers or discounts</a>.</p>
+    </article>
+    <article id="non-archival">
+      <h3>Non-Archival Presentation</h3>
+      <p>Authors may opt out of archival publication to preserve future publication opportunities or avoid publication costs.</p>
+      <p>Accepted papers will be made available exclusively on the workshop website with the authors’ consent.</p>
+      <p class="opt-out"><strong>To opt out, please email the organizers at <a href="mailto:scaleai.asplos@gmail.com">scaleai.asplos@gmail.com</a> immediately after submitting your manuscript via HotCRP.</strong></p>
+    </article>
 </section>
 <section class="scope" aria-labelledby="scope-heading"><h3 id="scope-heading">Workshop Scope and Motivation</h3>
 <p>SCALE-AI is a workshop on the cross-layer design of scale-up and scale-out fabrics and collective communication for AI systems. It brings together research on fabric architectures, collective algorithms, programming models, communication libraries, compilers, and runtimes. As AI systems increasingly rely on data, tensor, pipeline, and expert parallelism, communication and synchronization within and across accelerator nodes become first-order concerns, with collective operations central to many of these parallelization strategies.</p>
